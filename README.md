@@ -1,5 +1,7 @@
 # 🛃 AI Assistant for Customs Brokers (Telegram bot)
 
+![Customs broker assistant: NBK rates, translation, HS codes and duties in Telegram](docs/media/cover-en.jpg)
+
 **English** · [Русский](README.ru.md)
 
 [![Telegram](https://img.shields.io/badge/Telegram-@declarantkz__bot-26A5E4?logo=telegram&logoColor=white)](https://t.me/declarantkz_bot)
@@ -7,6 +9,14 @@
 **Try it:** [@declarantkz_bot](https://t.me/declarantkz_bot)
 
 A Telegram bot that takes the routine out of a customs broker's day in Kazakhstan (Eurasian Economic Union): it translates Chinese shipping documents into Russian PDFs, suggests and verifies HS codes (TN VED EAEU), drafts box 31 of the customs declaration, cross-checks document packages and declaration drafts, and calculates duties in tenge at the National Bank of Kazakhstan rate. It runs in production on a VPS in Docker, with prepaid per-user billing in KZT.
+
+## Demo
+
+[![Exchange rates, document translation, HS code and duty calculation in one Telegram chat](docs/media/declarant-demo-en.gif)](docs/media/declarant-demo-en.mp4)
+
+![Screens: NBK rates, translated PDF, HS code report, duty calculation](docs/media/screens.jpg)
+
+<sub>Rendered mockups, not phone recordings. Exchange rates and the duty calculation were produced by the bot's own code (NBK rate of 22.12.2026); the shipment is made up and the HS code answer is a hand-written sample. The bot speaks Russian, so the chat is in Russian. [MP4 version](docs/media/declarant-demo-en.mp4).</sub>
 
 ## Features
 
